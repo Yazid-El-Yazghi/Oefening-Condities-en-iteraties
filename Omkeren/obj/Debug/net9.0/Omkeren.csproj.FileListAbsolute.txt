@@ -1,0 +1,14 @@
+C:\Users\Yaya2\source\repos\Omkeren\bin\Debug\net9.0\Omkeren.exe
+C:\Users\Yaya2\source\repos\Omkeren\bin\Debug\net9.0\Omkeren.deps.json
+C:\Users\Yaya2\source\repos\Omkeren\bin\Debug\net9.0\Omkeren.runtimeconfig.json
+C:\Users\Yaya2\source\repos\Omkeren\bin\Debug\net9.0\Omkeren.dll
+C:\Users\Yaya2\source\repos\Omkeren\bin\Debug\net9.0\Omkeren.pdb
+C:\Users\Yaya2\source\repos\Omkeren\obj\Debug\net9.0\Omkeren.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yaya2\source\repos\Omkeren\obj\Debug\net9.0\Omkeren.AssemblyInfoInputs.cache
+C:\Users\Yaya2\source\repos\Omkeren\obj\Debug\net9.0\Omkeren.AssemblyInfo.cs
+C:\Users\Yaya2\source\repos\Omkeren\obj\Debug\net9.0\Omkeren.csproj.CoreCompileInputs.cache
+C:\Users\Yaya2\source\repos\Omkeren\obj\Debug\net9.0\Omkeren.dll
+C:\Users\Yaya2\source\repos\Omkeren\obj\Debug\net9.0\refint\Omkeren.dll
+C:\Users\Yaya2\source\repos\Omkeren\obj\Debug\net9.0\Omkeren.pdb
+C:\Users\Yaya2\source\repos\Omkeren\obj\Debug\net9.0\Omkeren.genruntimeconfig.cache
+C:\Users\Yaya2\source\repos\Omkeren\obj\Debug\net9.0\ref\Omkeren.dll
